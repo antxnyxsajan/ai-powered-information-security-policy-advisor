@@ -2,3 +2,7 @@ key.txt
 .env
 *.pyc
 backend/__pycache__/main.cpython-313.pyc
+node_modules/
+**/node_modules/
+__pycache__/
+venv/
